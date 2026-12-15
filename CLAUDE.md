@@ -9,3 +9,7 @@ Raspored, obaveze po terminima, plan eksperimenta i izvori su u PLAN.md. Prezent
 ## Tehničke napomene
 
 Python 3.9+, standardna biblioteka; pokretanje `python demo.py`, testiranje `python -m unittest discover -s tests -v`. Obični filter koristi upakovane bitove i determinističke SHA-256 pozicije. Counting filter tek treba izraditi: obraditi ponovljene pozicije, izbjeći prelijevanje brojača i dopustiti brisanje samo kad je članstvo potvrđeno vanjskim tačnim izvorom. Ne izmišljati podatke, rezultate ili izvore.
+
+## Stanje 14.12.2026.
+
+Za laboratorijsku 4 preuzet je stvarni UCI SMS Spam Collection (CC BY 4.0) u `data/sms_spam_collection.zip`. Skripta `experiment_sms.py` reproducibilno obrađuje jedinstvene tekstove i snima `results/sms_results.json`; ovo je eksperiment pripadnosti tačnog teksta, a ne detekcija spama. Jedna podjela seed 42: 3619 ubačenih i 1552 negativna upita; lažno pozitivnih 239, 35 i 5 za 4, 8 i 12 bitova po elementu. Counting filter i usporedbe vremena/memorije ostaju za finalni rad. `RADNA_VERZIJA_IZVJESTAJA.tex` je početni nacrt, nije kompajliran niti finalni izvještaj. PDF uputa sadrži ACM predložak: https://www.overleaf.com/latex/templates/association-for-computing-machinery-acm-small-standard-format-template/sksvmbxyfhnw.

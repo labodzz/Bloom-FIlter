@@ -13,7 +13,7 @@ class BloomFilter:
         self._bits = bytearray((size_bits + 7) // 8)
 
     def positions(self, value: str) -> list[int]:
-        """Odredi pozicije za tekst koristeći SHA-256 i indeks hash funkcije."""
+    
         if not isinstance(value, str):
             raise TypeError("Vrijednost mora biti tekst.")
         encoded = value.encode("utf-8")

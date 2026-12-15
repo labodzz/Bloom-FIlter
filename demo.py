@@ -1,4 +1,4 @@
-"""Mali, ponovljiv primjer umetanja i provjere članstva."""
+
 from bloom_filter import BloomFilter
 
 
@@ -14,7 +14,7 @@ def main():
         result = "mozda postoji" if bloom.might_contain(value) else "sigurno ne postoji"
         actual = "dodan" if value in inserted else "nije dodan"
         print(f"{value:8}: {result}; stvarno: {actual} (pozicije {bloom.positions(value)})")
-    print("\nvoce-10 je lazno pozitivan rezultat: nije dodan, ali svi njegovi bitovi su 1.")
+    
 
 
 if __name__ == "__main__":

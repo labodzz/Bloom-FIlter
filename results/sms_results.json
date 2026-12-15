@@ -1,0 +1,50 @@
+{
+  "dataset": "UCI SMS Spam Collection",
+  "dataset_sha256": "1587ea43e58e82b14ff1f5425c88e17f8496bfcdb67a583dbff9eefaf9963ce3",
+  "rows": 5574,
+  "unique_messages": 5171,
+  "duplicates_removed": 403,
+  "seed": 42,
+  "inserted_count": 3619,
+  "negative_queries": 1552,
+  "min_utf8_bytes": 2,
+  "max_utf8_bytes": 910,
+  "median_utf8_bytes": 61,
+  "python": "3.13.7 (tags/v3.13.7:bcee1c3, Aug 14 2025, 14:15:11) [MSC v.1944 64 bit (AMD64)]",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "results": [
+    {
+      "bits_per_element": 4,
+      "m_bits": 14476,
+      "k": 3,
+      "bit_array_bytes": 1810,
+      "false_negatives": 0,
+      "false_positives": 239,
+      "negative_queries": 1552,
+      "false_positive_rate": 0.15399484536082475,
+      "theoretical_approx": 0.14689159766038104
+    },
+    {
+      "bits_per_element": 8,
+      "m_bits": 28952,
+      "k": 6,
+      "bit_array_bytes": 3619,
+      "false_negatives": 0,
+      "false_positives": 35,
+      "negative_queries": 1552,
+      "false_positive_rate": 0.022551546391752577,
+      "theoretical_approx": 0.021577141463219263
+    },
+    {
+      "bits_per_element": 12,
+      "m_bits": 43428,
+      "k": 8,
+      "bit_array_bytes": 5429,
+      "false_negatives": 0,
+      "false_positives": 5,
+      "negative_queries": 1552,
+      "false_positive_rate": 0.0032216494845360823,
+      "theoretical_approx": 0.003142350345702593
+    }
+  ]
+}
